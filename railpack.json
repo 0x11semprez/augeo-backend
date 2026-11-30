@@ -1,6 +1,10 @@
 {
   "$schema": "https://schema.railpack.com",
+  "build": {
+    "buildCommand": "go build -ldflags=\"-w -s\" -o out ./cmd"
+  },
   "deploy": {
+    "startCommand": "./out",
     "aptPackages": ["libreoffice-calc", "fonts-dejavu-core"]
   }
 }
